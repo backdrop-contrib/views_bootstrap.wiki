@@ -1,6 +1,6 @@
 Some of the features:
 
-* Accordion
+* [[Accordion | Accordion]]
 * Carousel
 * Grid
 * Media Object
