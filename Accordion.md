@@ -1,4 +1,4 @@
-## One node per panel
+### One node per panel
 
 1. **Format** = Views Accordion
 2. Settings
