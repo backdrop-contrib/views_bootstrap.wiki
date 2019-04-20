@@ -1,4 +1,4 @@
-We removed this from the README file, because it no longer seems up-to-date or useful. Leaving it here for the record. 
+_We removed this from the README file, because it no longer seems up-to-date or useful. Leaving it here for the record. (4/20/19)_ 
 
 This module provides some format options for your Backdrop Views based on what you might see at <http://getbootstrap.com/components> .
 2/29/16 Here is a list so far of what the output of each option is:
